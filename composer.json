@@ -1,0 +1,4 @@
+{
+  "name": "fx/ade-deep-check",
+  "autoload": {"psr-4": {"Fx\\S6\\": "s6/"}}
+}
